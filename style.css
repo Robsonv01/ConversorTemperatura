@@ -1,0 +1,37 @@
+ * {
+            background-color: rgb(254, 255, 255);
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: #3a3838;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            box-shadow: 0 0 10px rgba(100, 98, 98, 0.1);
+        }
+
+        button {
+            margin-top: 15px;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: rgb(81, 243, 175);
+        }
+
+        button:active {
+            background-color: rgba(24, 24, 26, 0.4);
+        }
